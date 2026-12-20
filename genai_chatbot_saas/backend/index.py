@@ -4,7 +4,7 @@ from pydantic import BaseModel
 from gemini_service import generate_chat_response
 
 app = FastAPI(
-    title="GenAI Chatbot SaaS API created by PRAKAASH SENAPATI",
+    title="GenAI Chatbot SaaS API",
     description="FastAPI Backend for Gemini Integration",
     version="1.0.0"
 )
