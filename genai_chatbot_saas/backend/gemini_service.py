@@ -1,5 +1,5 @@
 from google import genai
-from config import Config
+from backend.config import Config
 
 # Validate settings before triggering endpoints
 Config.validate()
